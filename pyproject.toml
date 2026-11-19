@@ -5,7 +5,7 @@ description = "An MCP server wrapper for reducing tokens consumed by MCP tools."
 authors = [{ name = "Tim Esler", email = "tesler@atlassian.com" }]
 readme = "README.md"
 keywords = ['python']
-requires-python = ">=3.11,<4.0"
+requires-python = ">=3.11.5,<4.0"
 classifiers = [
     "Intended Audience :: Developers",
     "Programming Language :: Python",
